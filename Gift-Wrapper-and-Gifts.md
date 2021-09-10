@@ -1,3 +1,5 @@
+<img src="https://user-images.githubusercontent.com/28668883/132865653-38b907a3-9565-47e2-a5a1-4db9a4a72596.png" alt="Gift Wrapping Station" width="300"/>
+
 The Gift Wrapper is a craftable block that allows users to wrap gifts to give to other players. It consumes 2 string, 4 paper and 1 dye (or iron / gold ingot) in order to wrap a gift of maximum 6 items.
 
 ## Gifts
