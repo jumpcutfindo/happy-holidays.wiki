@@ -1,4 +1,5 @@
 <img src="https://user-images.githubusercontent.com/28668883/132863738-956abb64-2076-4c06-b47c-584d5c0206b1.png" alt="Ornaments!" width="400"/>
+
 Christmas ornaments are decorative blocks that can be placed against or on surfaces. They are a way for players to decorate their own Christmas trees, or placed on other surfaces for decorative purposes.
 
 Ornaments are also important to powering the Christmas Star. Ornaments of different rarities have different influences on the power level of the star, with common ornaments having the least power level and legendary ornaments having the most.
