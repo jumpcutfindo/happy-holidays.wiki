@@ -1,3 +1,5 @@
+<img src="https://user-images.githubusercontent.com/28668883/132863099-bb25dfbc-b7f8-48af-8a83-8eb0cbf51a4e.png" alt="Merry Christmas!" width="600"/>
+
 Christmas has come to Minecraft! Santa has finally paid a visit to the Minecraft world, although it hasn't been an easy ride!
  
 Whilst travelling over the Minecraft world, it seems that Santa lost control of his sleigh and has littered presents and magic across the Minecraft world! Presents are all over the overworld, mobs are now roaming about and it seems that tons of Christmas goodies are scattered all over the place!
