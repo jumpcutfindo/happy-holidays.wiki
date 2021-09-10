@@ -1,6 +1,10 @@
+<img src="https://user-images.githubusercontent.com/28668883/132864100-b1420fd2-8605-4956-843f-a04bd9655c02.png" alt="Christmas Star" width="400"/>
+
 The Christmas Star is a craftable block that can hold ornaments. Depending on the type of ornaments that are placed within it, it will affect Christmas blocks and mobs, as well as the player if they are within the radius.
 
 ## Tier and Point System
+<img src="https://user-images.githubusercontent.com/28668883/132864239-a3f6907b-2aca-44fd-964f-c6d9ea048ba5.png" alt="Interface" width="300"/>
+
 The Christmas Star has 5 tiers, which is based on the points that the ornaments placed within it gives:
 - Common ornaments give *5 points*
 - Rare ornaments give *10 points*
