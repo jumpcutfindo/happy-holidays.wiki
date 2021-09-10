@@ -1,3 +1,5 @@
+<img src="https://user-images.githubusercontent.com/28668883/132866282-8ec62ff5-4768-42b1-8b57-ea7bef174fa2.png" alt="Santa's Elf" width="400"/>
+
 Santa's Elf is a traveller from the North Pole who has come due to the beckoning of player in the Minecraft world. Summoned using a Santa's Elf Bell, he brings good tidings and decorations that players can use emeralds to buy. He also has a request for you to complete if you wish to do so.
 
 ## Santa's Elf Bell
