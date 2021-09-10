@@ -2,6 +2,7 @@ The Gift Wrapper is a craftable block that allows users to wrap gifts to give to
 
 ## Gifts
 <img src="https://user-images.githubusercontent.com/28668883/132865468-e7ffaff6-ca59-45ca-bde0-bdb785f4d03a.png" alt="Gifts"/>
+
 Wrapping an item will give it a glowing foil and indicate the wrapper of the gift on the hovered text. This can then be passed to other players to shake open by holding down right-click.
 
 Gifts can also be given to the Grinch for appeasement purposes.
