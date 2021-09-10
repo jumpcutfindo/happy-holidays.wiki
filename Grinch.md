@@ -1,3 +1,5 @@
+<img src="https://user-images.githubusercontent.com/28668883/132868298-c0f7562e-ba42-4122-9578-f92d5d3728e6.png" alt="Grinch!" width="450"/>
+
 The Grinch is a passive mob that will spawn near any presents. Just like his real-life counterpart, he despises Christmas and wishes to rid the Minecraft world of any Christmas-sy things.
 
 ## Behaviour
