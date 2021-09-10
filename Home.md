@@ -1,3 +1,5 @@
+<img src="https://user-images.githubusercontent.com/28668883/132862894-b2ef135d-2fa9-4861-a34b-d2ed69b5324b.png" width="400"/>
+
 Welcome to the wiki for Happy Holidays! This wiki will act as a reference to all things related to the mod.
 
 ## Starting off
