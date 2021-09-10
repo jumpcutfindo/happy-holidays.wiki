@@ -1,3 +1,5 @@
+<img src="https://user-images.githubusercontent.com/28668883/132866371-8281bf66-5e4b-4536-83e5-e6070ea4f859.png" alt="Happy Santa" width="400"/>
+
 Santa is the final boss of Christmas, and depending on how naughty or nice you've been, it could be a special kind of boss fight (a drop party), or a traditional, PvM kind of boss fight.
 
 Santa has two different types: Happy and Angry Santa. Happy Santa is a non-aggressive, non-hostile boss that will drop presents for players to loot around him. Angry Santa on the other hand is extremely aggressive and extremely hostile boss, who will try his best to kill any players around him.
