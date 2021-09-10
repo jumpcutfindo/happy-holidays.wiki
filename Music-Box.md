@@ -1,3 +1,5 @@
+<img src="https://user-images.githubusercontent.com/28668883/132865909-a46889bc-de4e-4db8-9b0e-d5973e07a419.png" alt="Music Box and Sheet Music" width="400"/>
+
 The Music Box is a craftable block that allows users to play Sheet Music. It works similarly to the jukebox, where right-clicking the block with a piece of sheet music will play the music tagged to it.
 
 ## Sheet Music
