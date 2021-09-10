@@ -1,3 +1,5 @@
+<img src="https://user-images.githubusercontent.com/28668883/132863980-d9832623-0db3-4fd8-bd68-7e80ebd609b5.png"/>
+
 Candy Cane Blocks come in two main variants: Normal and Festive.
 - Normal Candy Cane blocks are crafted using Red Dye and Sugar
 - Festive Candy Cane blocks are crafted using Red Dye, Green Dye and Sugar.
