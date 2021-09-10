@@ -3,26 +3,26 @@
 ### Christmas
 [Overview](https://github.com/jumpcutfindo/happy-holidays/wiki/Christmas)
 
-[Candy Cane Blocks](https://github.com/jumpcutfindo/happy-holidays/wiki/Candy-Cane-Blocks)
+[Ornaments](https://github.com/jumpcutfindo/happy-holidays/wiki/Ornaments)
 
 [Christmas Star](https://github.com/jumpcutfindo/happy-holidays/wiki/Christmas-Star)
+
+[Gingerbread Men and Blocks](https://github.com/jumpcutfindo/happy-holidays/wiki/Gingerbread-Men-and-Blocks)
+
+[Candy Cane Blocks](https://github.com/jumpcutfindo/happy-holidays/wiki/Candy-Cane-Blocks)
 
 [Food](https://github.com/jumpcutfindo/happy-holidays/wiki/Christmas-Food)
 
 [Gift Wrapper and Gifts](https://github.com/jumpcutfindo/happy-holidays/wiki/Gift-Wrapper-and-Gifts)
 
-[Gingerbread Men and Blocks](https://github.com/jumpcutfindo/happy-holidays/wiki/Gingerbread-Men-and-Blocks)
-
 [Grinch](https://github.com/jumpcutfindo/happy-holidays/wiki/Grinch)
-
-[Miscellaneous Decorations](https://github.com/jumpcutfindo/happy-holidays/wiki/Miscellaneous-Decorations)
 
 [Music Box](https://github.com/jumpcutfindo/happy-holidays/wiki/Music-Box)
 
-[Ornaments](https://github.com/jumpcutfindo/happy-holidays/wiki/Ornaments)
-
 [Presents](https://github.com/jumpcutfindo/happy-holidays/wiki/Presents)
+
+[Santa's Elf](https://github.com/jumpcutfindo/happy-holidays/wiki/Santa's-Elf)
 
 [Santa](https://github.com/jumpcutfindo/happy-holidays/wiki/Santa)
 
-[Santa's Elf](https://github.com/jumpcutfindo/happy-holidays/wiki/Santa's-Elf)
+[Miscellaneous Decorations](https://github.com/jumpcutfindo/happy-holidays/wiki/Miscellaneous-Decorations)
