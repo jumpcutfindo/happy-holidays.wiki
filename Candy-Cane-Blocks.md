@@ -6,6 +6,9 @@ Candy Cane Blocks come in two main variants: Normal and Festive.
 
 Their drops behave similar to Glowstone, where having a higher fortune level means that more of the items will drop. Using Silk Touch on the block will drop the original block. Breaking the block (without Silk Touch) gives the user a bunch of Candy Cane / Festive Candy Cane, and a chance to obtain the Enchanted Candy Cane. Using a pickaxe will break them faster.
 
+## Behaviour
+Candy Cane blocks have a primary weakness - explosions! They tend to break better when destroyed via explosives, i.e. they have a higher chance to drop the Enchanted Candy Cane if destroyed via an explosion. This effect is amplified when the source of the explosion is natural, such as a Creeper explosion or Ghast explosion.
+
 ## Candy Canes
 The Candy Canes / Festive Candy Canes that are dropped are edible. They can also be used to craft back the original Candy Cane block that was broken.
 
