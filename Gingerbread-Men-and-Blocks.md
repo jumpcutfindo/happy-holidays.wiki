@@ -4,16 +4,16 @@
 Gingerbread Men are passive, naturally spawning mobs that roam the Overworld of Minecraft. They spawn in small groups, with each group having a single leader that the rest follow. They wander aimlessly around the world, attempting to avoid any players that may come close to them.
 
 ## Behaviour
-Gingerbread Men will avoid players that come close to them, attempting to run away from the player in the process.
-
 Gingerbread Men's main weakness is water. Water turns them soggy (just like the blocks), and they are unable to dry themselves off unless they are placed near a fire source. After a certain amount of time being heated by the fire source, the Soggy Gingerbread Men will dry off.
 
 Gingerbread Men drop Gingerbread Dough for building Gingerbread Blocks or making Gingerbread Cookies. They also have a small chance to drop ornaments, and an even smaller chance to drop the Gingerbread Man Ornament.
 
+Gingerbread Men will run from players who come at them with water bucket in hand. When soggy however, they will follow players who are willing to provide them a heat source: holding a "heat emitting" item will cause the Soggy Gingerbread Men to follow you. Heat emitting items include lava, campfires and magma blocks.
+
 ## Soggy to Dry Conversion
 <img src="https://user-images.githubusercontent.com/28668883/132864736-3ee9e030-a5b7-47f5-914b-b26275b98a32.png" alt="Conversion" width="400"/>
 
-When Soggy Gingerbread Men are placed near a heat-emitting source for 15 seconds, they will convert back into normal Gingerbread Men. 
+When Soggy Gingerbread Men are placed near a heat-emitting source for 15 seconds, they will convert back into normal Gingerbread Men. Heat emitting sources include: lit furnaces, fires, campfires, magma blocks and lava.
 
 Conversion will cause them to drop their usual drops, and their rare ornament also drops at a higher chance.
 
