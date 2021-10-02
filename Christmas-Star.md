@@ -46,7 +46,7 @@ Placing blocks within the radius of effect of a star will emit particles and pla
 ### Bonus 
 - Candy Cane block has 200% increased chance to produce Enchanted Candy Cane
 - Candy Cane block always drops 4 candy canes regardless of tool
-- Present blocks have 100% increase in number of dropped items (except for scraps)
+- Present blocks have 100% increase in number of dropped items (except for scraps) (only when broken by player)
 - Grinch has 100% increase in dropped items
 - Grinch has 100% increase in chance to drop its ornament
 - Gingerbread Men have 100% increase in dropped items
