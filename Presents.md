@@ -6,7 +6,7 @@ Presents are naturally spawning blocks that have three stages of growth, from Ba
 Presents drop present scraps, with Baby Presents dropping 1, Adult Presents  dropping 2 and Elder Presents dropping 3. These can be crafted into Baby Presents for growing once again.
 
 ## Growing presents
-Presents, when placed under non-full blocks (e.g. upside-down stairs or fences) will be able to grow into their next stage. Their growth rate is also affected by whether they are under the influence of some Christmas Star in the vicinity.
+Presents can grow anywhere *except underneath Leaves*. Their growth rate is also affected by whether they are under the influence of some Christmas Star in the vicinity.
 
 ## The Grinch
 Grinches will spawn around present blocks occasionally, and they will attempt to break the presents if no players are around.
