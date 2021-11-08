@@ -1,8 +1,10 @@
 <img src="https://user-images.githubusercontent.com/28668883/132863980-d9832623-0db3-4fd8-bd68-7e80ebd609b5.png"/>
 
 Candy Cane Blocks come in two main variants: Normal and Festive.
-- Normal Candy Cane blocks are crafted using Red Dye and Sugar
-- Festive Candy Cane blocks are crafted using Red Dye, Green Dye and Sugar.
+- Normal Candy Cane blocks are crafted using Red Christmas Dye and Sugar
+- Festive Candy Cane blocks are crafted using Red Christmas Dye, Green Christmas Dye and Sugar.
+
+Candy Cane Blocks have variants in their Brick and Tile form, which can be crafted normally or via the stonecutter.
 
 Regardless of the tools' fortune level, the number of candy canes dropped will not be affected. Using Silk Touch on the block will drop the original block. Breaking the block (without Silk Touch) gives the user a bunch of Candy Cane / Festive Candy Cane, and a chance to obtain the Enchanted Candy Cane. Using a pickaxe will break them faster.
 
