@@ -1,6 +1,13 @@
 <img src="https://user-images.githubusercontent.com/28668883/132865909-a46889bc-de4e-4db8-9b0e-d5973e07a419.png" alt="Music Box and Sheet Music" width="400"/>
 
-The Music Box is a craftable block that allows users to play Sheet Music. It works similarly to the jukebox, where right-clicking the block with a piece of sheet music will play the music tagged to it.
+The Music Box is a craftable block that allows users to play Sheet Music. It is a storage for collected Sheet Music as well, where it has the same slots as a normal chest.
+
+Within the Music Box, players are able to place their Sheet Music where they want, which will indicate the order in which it should play. The controls inside the Music Box control the playback of the music. An indicator will show the currently active Sheet Music.
+- Play / Stop button -- self-explanatory, plays and stops the music
+- Prev / Next button -- jumps to the previous / next piece of sheet music
+- Loop -- enables looping when the Music Box has finished playing the last piece of sheet music
+
+Use this to create nice background music for a more Christmas-y atmosphere!
 
 ## Sheet Music
 Sheet Music can be obtained via breaking presents, or from the various Christmas mobs. 
