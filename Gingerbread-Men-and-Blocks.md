@@ -26,3 +26,5 @@ Gingerbread Blocks come in three main variants: Dough, Normal and Soggy.
 - Block of Soggy Gingerbread - Gingerbread Dough Blocks / Gingerbread Blocks turn into their Soggy variant when they come into contact with water
 
 Using a Hoe will break them faster.
+
+You can obtain their variants (Bricks and Tiles) using stonecutters or via crafting.
