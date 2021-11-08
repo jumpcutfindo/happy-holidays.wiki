@@ -29,4 +29,6 @@
 
 [Santa](https://github.com/jumpcutfindo/happy-holidays/wiki/Santa)
 
+[Snow Globe](https://github.com/jumpcutfindo/happy-holidays/wiki/Snow-Globe)
+
 [Miscellaneous Decorations](https://github.com/jumpcutfindo/happy-holidays/wiki/Miscellaneous-Decorations)
