@@ -2,7 +2,7 @@
 
 Welcome to the wiki for Happy Holidays! This wiki will act as a reference to all things related to the mod.
 
-The wiki is updated to **Happy Holidays v1.1.2**. This means that information here may not apply to versions released prior to this update, as well as versions released after!
+The wiki is updated to **Happy Holidays v1.2**. This means that information here may not apply to versions released prior to this update, as well as versions released after!
 
 ## Starting off
 For each holiday that's implemented in Happy Holidays, a guide book is craftable in game for users to reference when playing. The recipe for the book is obtained when you craft or obtain a book item in the game itself. Other than that, players can rely on the advancement system which has been tailored to guide you through the content of the mod!
