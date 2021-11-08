@@ -25,6 +25,7 @@ Christmas lights come in 6 unique colours as well, and emit light.
 Tinsels also come in 6 unique colours. Depending on the blocks next to them, they will automatically fill up the block with their texture if valid.
 
 **Bells**
+
 Bells come in 6 unique colours as well. Right-clicking the bell will ring it!
 
 ### Rare ornaments
