@@ -8,6 +8,8 @@ Santa's Elf is summoned using a Santa's Elf Bell. This is created by crafting an
 ## Behaviour
 Santa's Elf will stick around for 1 Minecraft day. He sells ornaments and other Christmas items (e.g. food, sheet music) which can be bought using emeralds. He also sells a new Santa's Elf Bell, which can be bought for 64 emeralds (or less, depending on whether he's affected by the Christmas Star).
 
+After Santa has been summoned and his respective event has been completed, Santa's Elf will begin to buyback any excess ornaments you may have. Use this opportunity to earn some Emeralds on the side, or just clear out your inventory in general!
+
 ## Toy Part Request
 Santa's Elf hasn't just come to Minecraft just to sell you things; he also needs some items for the workshop for them to create presents! You can buy a Toy Part Request from him (1 emerald, you get it back at the end) which lists a bunch of items he needs for the workshop.
 
