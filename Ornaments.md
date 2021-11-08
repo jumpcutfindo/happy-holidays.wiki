@@ -28,6 +28,11 @@ Tinsels also come in 6 unique colours. Depending on the blocks next to them, the
 
 Bells come in 6 unique colours as well. Right-clicking the bell will ring it!
 
+**Alphabet Ornaments**
+Alphabet Ornaments can be crafted via an Alphabet Ornament Template, that is obtained via the stonecutter with Glass. Placing the Alphabet Ornament Template in a stonecutter will give you the option to choose from the English alphabet.
+
+These ornaments also come in Christmas colours, and can be coloured by right-clicking the Ornament with the Christmas Dye. This will not consume the dye.
+
 ### Rare ornaments
 
 **Mob heads**
