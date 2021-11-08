@@ -3,6 +3,8 @@
 ### Christmas
 [Overview](https://github.com/jumpcutfindo/happy-holidays/wiki/Christmas)
 
+[Christmas Dyes](https://github.com/jumpcutfindo/happy-holidays/wiki/Christmas-Dyes)
+
 [Ornaments](https://github.com/jumpcutfindo/happy-holidays/wiki/Ornaments)
 
 [Christmas Star](https://github.com/jumpcutfindo/happy-holidays/wiki/Christmas-Star)
