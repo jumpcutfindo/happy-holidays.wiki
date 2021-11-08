@@ -1,5 +1,3 @@
-<img src="https://user-images.githubusercontent.com/28668883/132863738-956abb64-2076-4c06-b47c-584d5c0206b1.png" alt="Ornaments!" width="400"/>
-
 Christmas ornaments are decorative blocks that can be placed against or on surfaces. They are a way for players to decorate their own Christmas trees, or placed on other surfaces for decorative purposes.
 
 Ornaments are also important to powering the Christmas Star. Ornaments of different rarities have different influences on the power level of the star, with common ornaments having the least power level and legendary ornaments having the most.
@@ -25,6 +23,9 @@ Christmas lights come in 6 unique colours as well, and emit light.
 **Tinsel**
 
 Tinsels also come in 6 unique colours. Depending on the blocks next to them, they will automatically fill up the block with their texture if valid.
+
+**Bells**
+Bells come in 6 unique colours as well. Right-clicking the bell will ring it!
 
 ### Rare ornaments
 
@@ -55,20 +56,22 @@ Legendary ornaments are ornaments that are unique to specifc blocks / mobs. Note
 
 **Candy Cane Ornament**
 
-The Candy Cane Ornament is crafted using a piece of string with an Enchanted Candy Cane. This Enchanted Candy Cane has a *0.5% chance* to drop when the Candy Cane block is broken (without Silk Touch). Fortune does not have an impact on the drop rate.
+The Candy Cane Ornament is crafted using a piece of string with an Enchanted Candy Cane. This Enchanted Candy Cane has a chance to drop when the Candy Cane block is broken (without Silk Touch). Fortune does not have an impact on the drop rate.
+
+Candy Cane blocks have a higher chance of dropping Enchanted Candy Canes when exploded. If the explosion comes from a natural source, the chance is even higher.
 
 **Present Ornaments (Baby, Adult and Elder)**
 
-Each level of present has a *2% chance* to give its respective ornament when broken, alongside any loot that the present may drop.
+Each level of present has a chance to give its respective ornament when broken, alongside any loot that the present may drop.
 
 **Gingerbread Man Ornament**
 
-The Gingerbread Man Ornament is obtained via Gingerbread Men. Killing a Gingerbread Man gives the player a *0.5% chance* to obtain the ornament, while drying a Soggy Gingerbread Man has a *1% chance* to give the player the ornament.
+The Gingerbread Man Ornament is obtained via Gingerbread Men. You can either obtain it via killing them (really low chance), or convert them from their Soggy form to their Dry form!
 
 **Santa's Elf Ornament**
 
-The Santa's Elf Ornament is obtained via completion of the Santa Elf's Toy Part Request. There is a *20% chance* that the elf will give you an ornament after the request has been completed.
+The Santa's Elf Ornament is obtained via completion of the Santa Elf's Toy Part Request. There is a chance that the elf will give you an ornament after the request has been completed.
 
 **Grinch Ornament**
 
-The Grinch Ornament is obtained via appeasing the Grinch when he comes to try and break your presents. There is a *20% chance* that the Grinch will give you an ornament after he has been appeased.
+The Grinch Ornament is obtained via appeasing the Grinch when he comes to try and break your presents. There is a chance that the Grinch will give you an ornament after he has been appeased.
