@@ -7,6 +7,8 @@
 
 [Ornaments](https://github.com/jumpcutfindo/happy-holidays/wiki/Ornaments)
 
+[Stockings](https://github.com/jumpcutfindo/happy-holidays/wiki/Stockings)
+
 [Christmas Star](https://github.com/jumpcutfindo/happy-holidays/wiki/Christmas-Star)
 
 [Gingerbread Men and Blocks](https://github.com/jumpcutfindo/happy-holidays/wiki/Gingerbread-Men-and-Blocks)
