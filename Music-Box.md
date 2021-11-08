@@ -2,6 +2,7 @@
 
 The Music Box is a craftable block that allows users to play Sheet Music. It is a storage for collected Sheet Music as well, where it has the same slots as a normal chest.
 
+## Storage and Playback
 Within the Music Box, players are able to place their Sheet Music where they want, which will indicate the order in which it should play. The controls inside the Music Box control the playback of the music. An indicator will show the currently active Sheet Music.
 - Play / Stop button -- self-explanatory, plays and stops the music
 - Prev / Next button -- jumps to the previous / next piece of sheet music
