@@ -1,4 +1,5 @@
 [**Happy Holidays**](https://github.com/jumpcutfindo/happy-holidays/wiki)
+* [Intervals and Availability](https://github.com/jumpcutfindo/happy-holidays/wiki/Intervals-and-Availability)
 
 [**Christmas**](https://github.com/jumpcutfindo/happy-holidays/wiki/Christmas)
 * [Christmas Dyes](https://github.com/jumpcutfindo/happy-holidays/wiki/Christmas-Dyes)
