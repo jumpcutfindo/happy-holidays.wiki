@@ -8,7 +8,7 @@ Availabilty and Intervals are a set of new features in Happy Holidays that aims 
 
 ## Intervals
 
-Intervals determine the “active” period of the holiday: this means that between the two dates provided, the content of that holiday will be active and working. However, once this interval has been passed, some content of the mod will be dis`abled.
+Intervals determine the “active” period of the holiday: this means that between the two dates provided, the content of that holiday will be active and working. However, once this interval has been passed, some content of the mod will be disabled.
 
 - The default interval set for all holidays is `all_year`, meaning that all holidays will be active throughout the entire year
 - Players (with admin privileges / access to cheats) are able to tweak this by either using some presets, or defining their own intervals
