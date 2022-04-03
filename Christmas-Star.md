@@ -41,7 +41,7 @@ Placing blocks within the radius of effect of a star will emit particles and pla
 - Grinch has 10 / 20 / 30 / 40 / 50% increase in number of dropped items when appeased
 - Gingerbread Men have 10 / 20 / 30 / 40 / 50% increase in number of dropped items
 - Santa's Elf has 10 / 20 / 30 / 40 / 50% increase in number of dropped items
-- Grinch, Gingerbread Men and Santa's elf have 10 / 20 / 30 / 40 / 50% increase in chance to drop ornament
+- Grinch, Gingerbread Men, Santa's Elf and Nutcrackers have 10 / 20 / 30 / 40 / 50% increase in chance to drop ornament
             
 ### Bonus 
 - Candy Cane block has 200% increased chance to produce Enchanted Candy Cane
@@ -54,3 +54,4 @@ Placing blocks within the radius of effect of a star will emit particles and pla
 - Santa's Elf has 100% increase in dropped items
 - Santa's Elf have 100% increase in chance to drop its ornament
 - Santa's Elf has 80% off items
+- Nutcrackers have 100% increase in chance to drop its ornament
