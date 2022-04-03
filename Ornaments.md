@@ -4,7 +4,7 @@ Ornaments are also important to powering the Christmas Star. Ornaments of differ
 
 ## Rarities
 Ornaments have three distinct rarities: common, rare and legendary.
-- Common ornaments include any types of baubles, christmas lights and tinsels
+- Common ornaments include any types of baubles, christmas lights, christmas bells, tinsels or alphabet ornaments
 - Rare ornaments include any head ornaments
 - Legendary ornaments are unique ornaments that can be obtained from specific sources (more details later on)
 
@@ -24,7 +24,7 @@ Christmas lights come in 6 unique colours as well, and emit light.
 
 Tinsels also come in 6 unique colours. Depending on the blocks next to them, they will automatically fill up the block with their texture if valid.
 
-**Bells**
+**Christmas Bells**
 
 Bells come in 6 unique colours as well. Right-clicking the bell will ring it!
 
@@ -38,7 +38,7 @@ These ornaments also come in Christmas colours, and can be coloured by right-cli
 
 **Mob heads**
 
-Mob heads from vanilla Minecraft can be crafted with a piece of string to obtain their respective Head Ornament Blocks.
+Mob head ornaments are obtainable via breaking Christmas presents, or by interactions with Christmas mobs.
 
 ### Legendary ornaments
 All legendary ornaments must be obtained from specific sources.
@@ -47,6 +47,7 @@ All legendary ornaments must be obtained from specific sources.
 - Gingerbread Man Ornament
 - Santa's Elf Ornament
 - Grinch Ornament
+- Nutcracker Ornament
 
 ## Obtaining
 ### Common and rare ornaments
@@ -82,3 +83,7 @@ The Santa's Elf Ornament is obtained via completion of the Santa Elf's Toy Part 
 **Grinch Ornament**
 
 The Grinch Ornament is obtained via appeasing the Grinch when he comes to try and break your presents. There is a chance that the Grinch will give you an ornament after he has been appeased.
+
+**Nutcracker Ornament**
+
+The Nutcracker Ornament has a chance to drop when your tamed Nutcracker manages to land the killing blow on mobs. 
