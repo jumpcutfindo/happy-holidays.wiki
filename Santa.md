@@ -12,13 +12,20 @@ The naughty or nice meter simply indicates whether you've been naughty or nice. 
 In order to check your naughty or nice status, the Santa's Elf sells a Santa's List block that can be right-clicked to give you an indication of your naughty or nice status.
 
 Naughty actions here include:
-- Killing any passive mobs
-- Killing Santa's Elf will net you a huge naughty gain
+- Killing any passive mobs (-1)
+- Killing any Christmas mobs (except the ones specifically listed) (-20)
+- Killing a Nutcracker (-50)
+- Killing Santa's Elf (-200)
 
 Nice actions here include:
-- Killing any hostile mobs
-- Helping Santa's Elf (i.e. completing a Toy Parts Request)
-- Appeasing the Grinch
+- Killing any hostile mobs (+1)
+- Healing any mob (+1)
+- Drying a Gingerbread Man (+2)
+- Taming any mob (+5)
+- Taming a Nutcracker (+10)
+- Curing a Zombie Villager (+20)
+- Appeasing the Grinch (+20)
+- Helping Santa's Elf (i.e. completing a Toy Parts Request) (+50)
 
 ## Summoning Santa
 Santa can be summoned once a day per world. This can be done by pressing the huge yellow star in the Christmas Star that appears once you've reached Tier 5 on the star.
