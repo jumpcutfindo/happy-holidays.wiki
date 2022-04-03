@@ -1,6 +1,6 @@
-[Happy Holidays](https://github.com/jumpcutfindo/happy-holidays/wiki)
+[**Happy Holidays**](https://github.com/jumpcutfindo/happy-holidays/wiki)
 
-[Christmas](https://github.com/jumpcutfindo/happy-holidays/wiki/Christmas)
+[**Christmas**](https://github.com/jumpcutfindo/happy-holidays/wiki/Christmas)
 * [Christmas Dyes](https://github.com/jumpcutfindo/happy-holidays/wiki/Christmas-Dyes)
 * [Ornaments](https://github.com/jumpcutfindo/happy-holidays/wiki/Ornaments)
 * [Stockings](https://github.com/jumpcutfindo/happy-holidays/wiki/Stockings)
