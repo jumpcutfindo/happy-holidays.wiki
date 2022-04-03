@@ -16,4 +16,5 @@
 * [Santa's Elf](https://github.com/jumpcutfindo/happy-holidays/wiki/Santa's-Elf)
 * [Santa](https://github.com/jumpcutfindo/happy-holidays/wiki/Santa)
 * [Snow Globe](https://github.com/jumpcutfindo/happy-holidays/wiki/Snow-Globe)
+* [Christmas Outfits](https://github.com/jumpcutfindo/happy-holidays/wiki/Christmas-Outfits)
 * [Miscellaneous Decorations](https://github.com/jumpcutfindo/happy-holidays/wiki/Miscellaneous-Decorations)
