@@ -14,9 +14,12 @@ Intervals determine the “active” period of the holiday: this means that betw
 - Players (with admin privileges / access to cheats) are able to tweak this by either using some presets, or defining their own intervals
     - Example: using a preset: `/happyholidays christmas interval preset [all_year | seasonal]`
     - Example: setting a specific interval: `/happyholidays christmas interval set MM-DD MM-DD`
+- Presets:
+  - `all_year` literally means all year round, from 1st Jan to 31st Dec
+  - `seasonal` is an interval which I have personally determined to fit the holiday itself; for example, the `seasonal` setting for Christmas is from 1st Dec to 31st Dec
 - Intervals are world-specific — they only affect the world that the changes have been made on
 
-## Availability
+## Availability1o
 
 To further enhance customisability, we have Availability, which determines what content will be enabled or disabled! Availability determines whether a specific part of that holiday will be working, and this depends on the setting that has been applied to it.
 
