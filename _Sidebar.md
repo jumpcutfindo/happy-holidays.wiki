@@ -11,6 +11,7 @@
 * [Gift Wrapper and Gifts](https://github.com/jumpcutfindo/happy-holidays/wiki/Gift-Wrapper-and-Gifts)
 * [Grinch](https://github.com/jumpcutfindo/happy-holidays/wiki/Grinch)
 * [Music Box](https://github.com/jumpcutfindo/happy-holidays/wiki/Music-Box)
+* [Nutcrackers and Walnuts](https://github.com/jumpcutfindo/happy-holidays/wiki/Nutcrackers-and-Walnuts)
 * [Presents](https://github.com/jumpcutfindo/happy-holidays/wiki/Presents)
 * [Santa's Elf](https://github.com/jumpcutfindo/happy-holidays/wiki/Santa's-Elf)
 * [Santa](https://github.com/jumpcutfindo/happy-holidays/wiki/Santa)
