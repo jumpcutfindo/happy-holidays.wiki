@@ -57,6 +57,8 @@ Angry Santa attacks in three main phases, each with their own distinct sound eff
 
 Note that during the course of the battle, the speed at which he attacks will depend on his current health. This means as the fight progresses, he will be attacking players more aggressively!
 
+Santa's Explosive Presents are also available for players to craft and use for themselves. They are damage inflicting but non-griefing explosives that could come in handy when dealing with large groups of mobs!
+
 ## Santa's Gifts and Drops
 Santa's Gifts come in three main tiers, common, rare and legendary. Each tier of gift will give varying items, with legendary being the best.
 
